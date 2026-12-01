@@ -64,5 +64,95 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Dripdrop is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.hiive.com/securities/dripdrop-stock
+DripDrop provides fast-absorbing electrolyte powder and hydration solutions for athletes, military personnel, and everyday consumers. Founded by medical professionals, the company emphasizes science-backed ingredients, including six key electrolytes and fifteen vitamins, to support rapid rehydration, mental focus, and muscle recovery. Their product line includes sugar‑free options, mental‑focus blends with L‑theanine and green tea caffeine, and performance formulas with added carbohydrates and magnesium. DripDrop’s mission is to reimagine hydration through clinically proven formulations and convenient packaging for on‑the‑go use.
+
+**Areas:** Hydration · Health · Nutrition · Consumer Goods · Electrolytes
+
+## Dripdrop on APIs.io
+
+Everything profiled for Dripdrop is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/dripdrop/](https://apis.io/providers/dripdrop/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [DripDrop API](https://apis.io/apis/dripdrop/dripdrop-api/) — Hydration API for DripDrop
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Dripdrop Domain Security](https://apis.io/security/dripdrop/dripdrop-domain-security/)
+- [Dripdrop Vulnerability Disclosure](https://apis.io/security/dripdrop/dripdrop-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://dripdrop.com)
+- [Documentation](https://dripdrop.com/pages/founding-story)
+- [Security](https://clarity.com/vdp)
+- [Terms of service](https://dripdrop.com/policies/terms-of-service)
+- [Privacy policy](https://dripdrop.com/policies/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 13.9** — emerging · rubric 0.30.0 · scored 2026-11-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 17.0 |
+
+**Agent readiness 8.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | platform (partial credit) |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 15.6** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dripdrop/](https://apis.io/providers/dripdrop/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Dripdrop: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/dripdrop/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
